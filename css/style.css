@@ -130,6 +130,7 @@ a {
 }
 
 .order_btn {
+    display: inline-block;
     background: #3B2418;
     color: #FFFFFF;
     font-size: 18px;
@@ -367,6 +368,20 @@ a {
     background: #C8843A;
 }
 
+.order-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.order-col {
+    flex: 1;
+}
+
 /* Menu.html file */
 
 
@@ -564,12 +579,24 @@ a {
 
 /* about.html file */
 
+.about-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
 .about-section {
-    max-width: 700px;
+    flex: 1;
+    padding: 20px;
     margin: 0 auto;
     padding: 30px 20px 10px;
     text-align: center;
     color: #3B2418;
+    border: 2px solid #3B2418;
+    border-radius: 20px;
 }
 
 
@@ -603,15 +630,61 @@ a {
 }
 
 
+/* Welcome popup */
+
+.welcome-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(59, 36, 24, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-box {
+    background-color: #F7EFE5;
+    color: #3B2418;
+    border: 5px solid #3B2418;
+    border-radius: 30px;
+    padding: 40px;
+    width: 85%;
+    max-width: 400px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+}
+
+.welcome-box h2 {
+    margin-top: 0;
+    font-size: 32px;
+}
+
+.welcome-box p {
+    font-size: 20px;
+     font-family: 'Playfair Display', serif;
+    margin-bottom: 25px;
+}
+
+.welcome-btn {
+    background-color: #3B2418;
+    color: #F7EFE5;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-size: 18px;
+    font-family: 'Playfair Display', serif;
+    cursor: pointer;
+}
+
+.welcome-btn:hover {
+    background-color: #C8843A;
+}
+
 @media screen and (max-width: 768px) {
 
-    /* Header: */
-    .site-header {
-        flex-direction: column;
-        height: auto;
-        gap: 10px;
-    }
-
+ 
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
@@ -648,4 +721,14 @@ a {
         width: 90%;
         height: 300px;
     }
+
+
+    .about-row {
+        flex-direction: column;
+    }
+
+     .order-row {
+        flex-direction: column;
+    }
+    
 }

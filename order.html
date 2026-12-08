@@ -10,11 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    
+    <script src="script.js"></script>
 </head>
 
 <body>
@@ -42,14 +38,19 @@
 
         </section>
 
+        <div class="order-row">                                   
+
+            <div class="order-col">        
+
         <section class="page-title">
 
             <h2>Pre-Order for Pick-up</h2>
+            <p class="page-paragraph">Choose your drink and pick-up time, and we'll have it ready.</p>
 
         </section>
 
 
-        <form class="order-form" action="https://api.web3forms.com/submit" method ="POST" id="preorder">
+        <form class="order-form" action="https://api.web3forms.com/submit" method ="POST" id="preorder" onsubmit="return confirmSend()">
 
             <input type="hidden" name="access_key" value="4f1fb3a9-5d27-4991-941b-31b1b4a7db70">
             <input type="hidden" name="subject" value="Pre-order from Slowfolk Coffee">
@@ -127,6 +128,10 @@
 
         </form>
 
+            </div>  
+
+            <div class="order-col">   
+
         <section class="page-title" id="reserve">
 
             <h2>Reserve a Table</h2>
@@ -134,7 +139,7 @@
 
         </section>
 
-        <form class="order-form" action="https://api.web3forms.com/submit" method="POST">
+        <form class="order-form" action="https://api.web3forms.com/submit" method="POST" onsubmit="return confirmSend()">
 
             <input type="hidden" name="access_key" value="4f1fb3a9-5d27-4991-941b-31b1b4a7db70">
             <input type="hidden" name="subject" value="Reservation from Slowfolk Coffee">
@@ -165,6 +170,10 @@
             </div>
 
         </form>
+
+         </div>                                                
+
+        </div>     
         
     </main>
     

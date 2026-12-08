@@ -9,10 +9,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script src="script.js" type="text/javascript"></script>
     
 </head>
 
-<body>
+<body onload="startTransitions()">
     <header class="site-header">
         <a href="index.html" class="logo"><img src="images/logo1.jpg" alt="Slowfolk Coffee logo">Slowfolk Coffee</a>
         <nav>
@@ -132,5 +133,16 @@
 
         
     </footer>
+    
+      <div class="welcome-overlay" id="welcomePopup">
+        <div class="welcome-box">
+            <h2>Welcome, Customer!</h2>
+            <p>Slow down, sip local.</p>
+            <button class="welcome-btn" onclick="closeWelcome()">Come on in</button>
+        </div>
+    </div>
+
+     <script>showWelcome();</script>
+
 </body>
 </html>
