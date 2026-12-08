@@ -24,7 +24,7 @@ function setupButtons() {
 
       
       button.onmousedown = function () {
-        this.style.transform = "scale(0.95)";
+             ;
       };
 
       
@@ -40,7 +40,7 @@ window.addEventListener("load", setupButtons);
 function showWelcome() {
   var heading = document.querySelector(".hero h1");
 
-  // If there is no .hero on this page (not index.html), stop
+  
   if (heading == null) {
     return;
   }

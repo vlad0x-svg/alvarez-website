@@ -709,6 +709,12 @@ a {
         padding-bottom: 80px;
     }
 
+    
+     .order-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
