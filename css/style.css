@@ -29,6 +29,7 @@ h1, p {
 
 main {
     flex: 1;
+    padding-bottom: 40px;
 }
 
 a {
@@ -606,13 +607,16 @@ a {
 
 .about-section {
     flex: 1;
-    padding: 20px;
     margin: 0 auto;
-    padding: 30px 20px 10px;
+    padding: 30px 20px;
     text-align: center;
     color: #3B2418;
     border: 2px solid #3B2418;
     border-radius: 20px;
+}
+
+.about-section .menu_btn {
+    margin: 5px;
 }
 
 
@@ -700,7 +704,11 @@ a {
 
 @media screen and (max-width: 768px) {
 
- 
+    
+     main {
+        padding-bottom: 80px;
+    }
+
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
@@ -731,6 +739,7 @@ a {
     .contact-info {
         width: 90%;
         box-sizing: border-box;
+
     }
 
     .contact-map {
